@@ -33,7 +33,7 @@ class FrontentBuilder:
         self.dist.mkdir(parents=True, exist_ok=True)
 
     async def copy_assets(self) -> None:
-        for path in self.glob('**/*.js', '**/*.css'):
+        for path in self.glob('**/*.js', '**/*.css', '**/*.ico'):
             destpath = f'assets/{path}'
             logger.info(f'Copying {destpath}')
             dest = self.dist/destpath

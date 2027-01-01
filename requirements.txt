@@ -12,6 +12,7 @@ requests
 sentry-sdk[fastapi]
 sqlalchemy
 uvicorn[standard]
+psycopg[binary]
 
 # https://github.com/biglocalnews/warn-scraper
 # xlrd
