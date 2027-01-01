@@ -19,3 +19,4 @@ psycopg[binary]
 # xvfbwrapper
 # webdriver-manager
 
+urllib3==1.26.18
