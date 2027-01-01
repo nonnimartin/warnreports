@@ -85,3 +85,41 @@ rapi-doc {
   --bg: var(--bs-body-bg);
   --header-bg: var(--bs-body-bg);
 }
+
+.explorer-map {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.explorer-map-state {
+  cursor: pointer;
+  transition: filter 120ms ease;
+}
+
+.explorer-map-state:hover {
+  filter: brightness(1.15);
+}
+
+.explorer-map-state:focus {
+  outline: none;
+  stroke: var(--bs-body-color);
+  stroke-width: 2px;
+}
+
+.explorer-legend-swatch {
+  display: inline-block;
+  width: 1rem;
+  height: 0.75rem;
+  border-radius: 2px;
+  margin-right: 0.25rem;
+}
+
+.explorer-company-row {
+  cursor: default;
+}
+
+.explorer-company-row:focus-within,
+.explorer-company-row:hover {
+  background-color: var(--bs-tertiary-bg);
+}
