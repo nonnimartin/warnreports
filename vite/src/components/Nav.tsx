@@ -4,6 +4,7 @@ export default function () {
   const links = [
     ['/', 'Home'],
     ['/search', 'Search'],
+    ['/explorer', 'Explorer'],
     ['/feed', 'Feed'],
     ['/api/docs', 'API'],
     ['/about', 'About'],

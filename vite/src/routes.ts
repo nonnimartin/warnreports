@@ -7,6 +7,7 @@ export default [
   index(page('home')),
   ...[
     'search',
+    'explorer',
     'feed',
     'api/docs',
     'about',
